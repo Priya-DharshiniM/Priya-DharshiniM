@@ -1,16 +1,23 @@
-## Hi there 👋
+# Welcome to my Code Space! I'm Priya Dharshini M  
 
-<!--
-**Priya-DharshiniM/Priya-DharshiniM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 *IT Student @ VCET*  
+🚀 *Aspiring Developer*  
+🌐 Passionate about *Web Development & Problem Solving*  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Skills
+- 🌑 Frontend: HTML, CSS, JavaScript  
+- ⚡ Programming: Java, C  
+- 🛠️ Tools:GitHub, VS Code  
+
+---
+
+### 📫 Connect with Me
+- 📧 Email: priyamani052006@gmail.com 
+- 💼 [LinkedIn](https://www.linkedin.com/in/priya-dharshini-8b3a20333)  
+
+
+---
+
+⭐️ “Code. Learn. Build. Repeat.”
